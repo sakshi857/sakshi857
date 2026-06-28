@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Sakshi Adhav 👋
 
-<!--
-**sakshi857/sakshi857** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Aspiring Software Developer  
+📍 Pune, Maharashtra, India
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing Master of Computer Applications (MCA)
+- 🌱 Currently learning Full Stack Development
+- 💡 Passionate about Software Development and AI
+- 🚀 Building real-world academic and personal projects
+- 📚 Always learning new technologies
+
+## 🛠️ Skills
+
+### Programming Languages
+- Java
+- Python
+- PHP
+- SQL
+
+### Web Technologies
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+### Database
+- MySQL
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- XAMPP
+- MySQL Workbench
+
+## 🎯 Career Goal
+
+To become a skilled Full Stack Developer and contribute to innovative software solutions while continuously learning and growing in the field of technology.
+
+⭐ Thank you for visiting my profile!
